@@ -1,9 +1,7 @@
 import unittest
 from calc import add, sub, mul, div
 
-# unit tests for calculator
 class testcalc(unittest.TestCase):
-
     def testadd(self):
         self.assertEqual(add(2, 3), 5)
         self.assertEqual(add(-1, 1), 0)
