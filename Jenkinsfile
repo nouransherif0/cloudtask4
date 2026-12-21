@@ -6,7 +6,7 @@ pipeline {
         stage('Clone/Pull Repository') {
             steps {
                 // get latest code from git repo
-                git branch: 'main', url: 'https://github.com/YOUR_USERNAME/YOUR_REPO.git'
+                git branch: 'main', url: 'https://github.com/nouransherif0/cloudtask4.git'
             }
         }
 
